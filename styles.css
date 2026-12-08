@@ -1,5 +1,24 @@
+@font-face {
+    font-family: "SN Pro";
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url("assets/fonts/sn-pro-latin-ext-wght-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "SN Pro";
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url("assets/fonts/sn-pro-latin-wght-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
     color-scheme: dark;
+    --font-rounded: ui-rounded, "SF Pro Rounded", "SN Pro", "Hiragino Maru Gothic ProN", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
     --ink: #090b0b;
     --paper: #0f1211;
     --paper-deep: #181c1a;
@@ -19,13 +38,14 @@ body {
     margin: 0;
     min-width: 320px;
     overflow-x: hidden;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-rounded);
     color: var(--white);
     background: var(--paper);
     letter-spacing: 0;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 }
+button, input, select, textarea { font-family: inherit; }
 .page-light {
     position: fixed;
     z-index: 20;
@@ -225,9 +245,10 @@ h1, h2, h3, p { margin-top: 0; }
 h1 {
     margin-bottom: 24px;
     max-width: 680px;
-    font-size: 72px;
+    font-size: clamp(56px, 7vw, 86px);
     font-weight: 740;
-    line-height: 0.98;
+    line-height: 0.96;
+    letter-spacing: -0.03em;
 }
 .hero-lede {
     max-width: 590px;
@@ -295,6 +316,7 @@ h1 {
     transition-delay: var(--delay);
 }
 .year-grid.is-filled .year-cell { background: linear-gradient(180deg, rgba(255, 255, 255, 0.15), transparent 46%), var(--cell-color); transform: scale(1); opacity: 1; }
+.year-grid.is-filled .year-cell.is-missed { background: #232726; transform: scale(1); opacity: 0.55; }
 .year-caption { display: flex; align-items: baseline; justify-content: space-between; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line-light); }
 .year-caption strong { font-size: 72px; line-height: 1; }
 .year-caption span { color: var(--muted-dark); font-size: 16px; }

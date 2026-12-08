@@ -59,7 +59,11 @@ if (yearGrid) {
     const fragment = document.createDocumentFragment();
     for (let index = 0; index < 365; index += 1) {
         const cell = document.createElement('span');
-        cell.className = 'year-cell';
+        const week = Math.floor(index / 7);
+        const day = index % 7;
+        const hash = (index * 37 + week * 13 + day * 5) % 23;
+        const isMissed = hash < 4 || (week % 9 === 4 && day > 4) || (week === 21 && (day === 2 || day === 3));
+        cell.className = isMissed ? 'year-cell is-missed' : 'year-cell';
         cell.style.setProperty('--cell-color', '#82d1bb');
         cell.style.setProperty('--delay', `${Math.min(1.5, index * 0.004)}s`);
         fragment.appendChild(cell);
@@ -121,6 +125,13 @@ const modes = {
         kicker: 'This week',
         title: 'Make the next checkmark obvious.',
         description: 'A focused weekly board keeps today close without hiding the rhythm you are building.'
+    },
+    month: {
+        image: `${screenBase}02-habit-overview.png`,
+        alt: 'HabitBit monthly habit grids on iPhone',
+        kicker: 'This month',
+        title: 'Every habit, in its own color.',
+        description: 'Seven-column monthly grids show each routine at a glance—filled days, empty days, and the quiet rhythm between them.'
     },
     year: {
         image: `${screenBase}01-yearly-view.png`,

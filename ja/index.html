@@ -25,7 +25,7 @@
     <link rel="icon" type="image/png" href="../habitbit.png">
     <link rel="apple-touch-icon" href="../habitbit.png">
     <link rel="preload" href="../assets/screens/ja/02-habit-overview.png" as="image">
-    <link rel="stylesheet" href="../styles.css?v=10">
+    <link rel="stylesheet" href="../styles.css?v=12">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="HabitBit">
     <meta property="og:locale" content="ja_JP">
@@ -58,12 +58,6 @@
       "softwareRequirements": "iOS / iPhone",
       "inLanguage": "ja",
       "isAccessibleForFree": true,
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "bestRating": "5",
-        "ratingCount": "5"
-      },
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -154,14 +148,14 @@
             <div class="hero-grid" id="hero-grid" aria-hidden="true"></div>
             <div class="hero-shade" aria-hidden="true"></div>
             <div class="hero-copy reveal">
-                <p class="eyebrow">iPhoneのためのHabitBit</p>
-                <h1 id="hero-title">シンプルで見やすい、iPhoneの習慣トラッカー。</h1>
-                <p class="hero-lede">余計なものに邪魔されず、毎日の習慣を育てましょう。ワンタップで記録し、1週間、1か月、1年を通したルーティン、連続記録、進捗を見渡せます。</p>
+                <p class="eyebrow">iPhone向けビジュアル習慣トラッカー</p>
+                <h1 id="hero-title">日々は積み重なる。</h1>
+                <p class="hero-lede">iPhone向けのシンプルなビジュアル習慣トラッカー。ワンタップで記録し、週・月・年単位でルーティンと継続の流れを見渡せます。</p>
                 <a class="app-store-button" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="アプリを入手: HabitBit">
                     <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z"/></svg>
                     <span><small>App Storeから</small><strong>App Store</strong></span>
                 </a>
-                <p class="hero-note">アカウントは不要です。習慣データは端末内に保存されます。</p>
+                <p class="hero-note">アカウント不要。ノイズなし。記録は端末内に保存されます。</p>
             </div>
             <a class="scroll-cue" href="#proof" aria-label="1年を見る"><span>1年を見る</span><span aria-hidden="true">↓</span></a>
         </section>
@@ -174,7 +168,7 @@
             </div>
             <div class="year-stage" aria-label="一年の積み重ねを、ひと目で。">
                 <div class="year-grid" id="year-grid" aria-hidden="true"></div>
-                <div class="year-caption"><strong>365</strong><span>目に見える、小さな選択の積み重ね</span></div>
+                <div class="year-caption"><strong>365</strong><span>毎日じゃなくても、あなたの前進。</span></div>
             </div>
         </section>
 
@@ -189,13 +183,14 @@
 
         <section class="experience" id="experience" aria-labelledby="experience-title">
             <div class="section-shell experience-heading reveal">
-                <p class="eyebrow dark">ひとつの習慣。3つの視点。</p>
+                <p class="eyebrow dark">ひとつの習慣。あらゆる距離で。</p>
                 <h2 id="experience-title">今日は近くに。<br>必要なときは、全体を見渡す。</h2>
             </div>
             <div class="mode-explorer section-shell">
                 <div class="mode-copy reveal">
-                    <div class="mode-control" role="tablist" aria-label="ひとつの習慣。3つの視点。">
+                    <div class="mode-control" role="tablist" aria-label="ひとつの習慣。あらゆる距離で。">
                         <button type="button" role="tab" aria-selected="true" data-mode="week">週間</button>
+                        <button type="button" role="tab" aria-selected="false" data-mode="month">月</button>
                         <button type="button" role="tab" aria-selected="false" data-mode="year">年間</button>
                         <button type="button" role="tab" aria-selected="false" data-mode="detail">履歴</button>
                     </div>
@@ -257,7 +252,7 @@
                 <div class="privacy-copy reveal"><p class="eyebrow dark">最初からプライベート</p><h2 id="privacy-title">習慣は、とても個人的なもの。<br>そのまま守れます。</h2></div>
                 <div class="privacy-details reveal">
                     <p>HabitBitにアカウントは必要ありません。習慣名、メモ、達成記録は端末内に保存されます。</p>
-                    <dl><div><dt>アカウント</dt><dd>不要</dd></div><div><dt>習慣データ</dt><dd>端末内に保存</dd></div><div><dt>利用状況の分析</dt><dd>現在のバージョンでは無効</dd></div></dl>
+                    <dl><div><dt>アカウント</dt><dd>不要</dd></div><div><dt>習慣データ</dt><dd>端末内に保存</dd></div><div><dt>利用状況の分析</dt><dd>オフ（収集なし）</dd></div></dl>
                     <a class="text-link" href="../privacy.html">プライバシーポリシーを読む <span aria-hidden="true">→</span></a>
                 </div>
             </div>
@@ -274,41 +269,6 @@
                     <details><summary>HabitBitは無料ですか？</summary><p>HabitBitは無料でダウンロードして利用できます。任意のPro購入で、無制限の習慣、高度な統計、Proウィジェット、ファイルの書き出し・読み込み、追加テーマカラーを利用できます。プランと地域別価格はアプリ内に表示されます。</p></details>
                 </div>
             </div>
-        </section>
-
-        <section class="reviews" id="reviews" aria-labelledby="reviews-title">
-            <div class="section-shell reviews-heading reveal">
-                <div>
-                    <p class="eyebrow dark">App Storeの初期レビュー</p>
-                    <h2 id="reviews-title">長く続くルーティンのために。</h2>
-                </div>
-                <a class="rating-summary" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="長く続くルーティンのために。">
-                    <strong>5.0</strong>
-                    <span class="rating-stars" aria-label="5 / 5">★★★★★</span>
-                    <small>App Storeで5件の評価</small>
-                </a>
-            </div>
-            <div class="section-shell review-grid">
-                <article class="review-card reveal">
-                    <div class="review-stars" aria-label="5 / 5">★★★★★</div>
-                    <h3>便利！</h3>
-                    <blockquote>「毎日のルーティンを続ける助けになります。素晴らしいです。」</blockquote>
-                    <div class="review-meta"><strong>kajdjskakfjd</strong><span>確認済みのApp Storeレビュー</span></div>
-                </article>
-                <article class="review-card reveal">
-                    <div class="review-stars" aria-label="5 / 5">★★★★★</div>
-                    <h3>おめでとう</h3>
-                    <blockquote>「生活を楽にしてくれるアプリです。ありがとう。」</blockquote>
-                    <div class="review-meta"><strong>Virtualinho</strong><span>確認済みのApp Storeレビュー</span></div>
-                </article>
-                <article class="review-card reveal">
-                    <div class="review-stars" aria-label="5 / 5">★★★★★</div>
-                    <h3>すごい！</h3>
-                    <blockquote>「最初からこんな結果になるとは思いませんでした！」</blockquote>
-                    <div class="review-meta"><strong>anlglgr</strong><span>確認済みのApp Storeレビュー</span></div>
-                </article>
-            </div>
-            <p class="section-shell reviews-note">App Storeに公開された確認済みレビューです。</p>
         </section>
 
         <section class="final-cta" aria-labelledby="final-title">
@@ -332,7 +292,7 @@
             <p>© <span id="current-year">2026</span> HabitBit. Alpsu Dilbilirが開発。</p>
         </div>
     </footer>
-    <script type="application/json" id="mode-translations">{"week":{"alt":"iPhoneに表示されたHabitBitの週間習慣グリッド","kicker":"今週","title":"次のチェックを迷わない。","description":"週間ボードで今日を身近に保ちながら、積み上がるリズムも見失いません。"},"year":{"alt":"iPhoneに表示されたHabitBitの年間習慣グリッド","kicker":"今年","title":"継続をひと目で見る。","description":"年間表示は、何百もの小さな選択を、進歩が伝わるひとつの記録に変えます。"},"detail":{"alt":"iPhoneに表示されたHabitBitの習慣履歴","kicker":"習慣の履歴","title":"ひとつひとつのマスの物語を見る。","description":"達成を振り返り、メモを読み返し、ひとつの習慣が時間とともにどう育ったかを確認できます。"}}</script>
-    <script src="../app.js?v=5" defer></script>
+    <script type="application/json" id="mode-translations">{"week":{"alt":"iPhoneに表示されたHabitBitの週間習慣グリッド","kicker":"今週","title":"次のチェックを迷わない。","description":"週間ボードで今日を身近に保ちながら、積み上がるリズムも見失いません。"},"year":{"alt":"iPhoneに表示されたHabitBitの年間習慣グリッド","kicker":"今年","title":"継続をひと目で見る。","description":"年間表示は、何百もの小さな選択を、進歩が伝わるひとつの記録に変えます。"},"detail":{"alt":"iPhoneに表示されたHabitBitの習慣履歴","kicker":"習慣の履歴","title":"ひとつひとつのマスの物語を見る。","description":"達成を振り返り、メモを読み返し、ひとつの習慣が時間とともにどう育ったかを確認できます。"},"month":{"alt":"iPhone上のHabitBit月間習慣グリッド","kicker":"今月","title":"すべての習慣を、それぞれの色で。","description":"7列の月間グリッドで、達成した日も空いた日も、その間にある静かなリズムもひと目でわかります。"}}</script>
+    <script src="../app.js?v=6" defer></script>
 </body>
 </html>

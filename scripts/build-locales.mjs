@@ -13,14 +13,14 @@ const english = {
   og: 'A simple daily habit tracker and routine planner with weekly, monthly and yearly progress grids.',
   schema: 'HabitBit is a simple visual habit tracker and routine planner for iPhone with daily check-ins, weekly, monthly and yearly progress grids, reminders, widgets, streak statistics and a focus timer.',
   navFeatures: 'Features', navHow: 'How it works', navGet: 'Get the app',
-  heroEye: 'HabitBit for iPhone', heroTitle: 'The simple visual habit tracker for iPhone.',
-  heroBody: 'Build daily habits without the clutter. Check in with one tap, then see your routine, streaks and progress across a week, a month or an entire year.',
-  downloadOn: 'Download on the', heroNote: 'No account required. Your habit records stay on your device.', seeYear: 'See the year',
+  heroEye: 'Visual habit tracker for iPhone', heroTitle: 'The days add up.',
+  heroBody: 'A simple visual habit tracker for iPhone. Check in with one tap and see your routine, streaks and progress across a week, a month or an entire year.',
+  downloadOn: 'Download on the', heroNote: 'No account. No noise. Your habit records stay on your device.', seeYear: 'See the year',
   proofEye: 'The idea behind HabitBit', proofTitle: 'A year should look like something.',
-  proofBody: 'Motivation is difficult to remember. Progress is easier to trust when every day leaves a mark.', proofCaption: 'small decisions, made visible',
+  proofBody: 'Motivation is difficult to remember. Progress is easier to trust when every day leaves a mark.', proofCaption: 'Not every day. Still your progress.',
   filmEye: 'Designed around the return.', filmTitle: 'One tap today.<br>The whole story tomorrow.',
-  experienceEye: 'One habit. Three distances.', experienceTitle: 'Stay close to today.<br>Zoom out when you need perspective.',
-  week: 'Week', year: 'Year', history: 'History', thisWeek: 'This week',
+  experienceEye: 'One habit. Every distance.', experienceTitle: 'Stay close to today.<br>Zoom out when you need perspective.',
+  week: 'Week', month: 'Month', year: 'Year', history: 'History', thisWeek: 'This week',
   weekTitle: 'Make the next checkmark obvious.', weekBody: 'A focused weekly board keeps today close without hiding the rhythm you are building.',
   statsEye: 'Patterns, not pressure', statsTitle: 'Understand what helps you return.',
   statsBody: 'See streaks, completion rates and longer-term patterns without turning your routine into a spreadsheet.',
@@ -36,7 +36,7 @@ const english = {
   step3: 'See the pattern', step3Body: 'Switch between weekly, monthly and yearly views to understand streaks, missed days and long-term consistency.',
   privacyEye: 'Private by default', privacyTitle: 'Your habits are personal.<br>They can stay that way.',
   privacyBody: 'HabitBit does not require an account. Habit names, notes and completion records stay locally on your device.',
-  account: 'Account', notRequired: 'Not required', habitRecords: 'Habit records', stored: 'Stored on device', analytics: 'Usage analytics', disabled: 'Disabled in the current release', readPrivacy: 'Read the full privacy policy',
+  account: 'Account', notRequired: 'Not required', habitRecords: 'Habit records', stored: 'Stored on device', analytics: 'Usage analytics', disabled: 'Off. None collected.', readPrivacy: 'Read the full privacy policy',
   faqEye: 'Good to know', faqTitle: 'Questions before your first checkmark.',
   q1: 'What is HabitBit?', a1: 'HabitBit is a simple visual habit tracker and routine planner for iPhone. Daily check-ins build into weekly, monthly and yearly grids, making routines, streaks and long-term progress easier to see.',
   q2: 'Do I need an account?', a2: 'No. You can start tracking without creating an account. Habit records are stored locally on your device.',
@@ -65,7 +65,7 @@ function buildLocale(locale) {
   if (missing.length) throw new Error(`${lang}: missing translations: ${missing.join(', ')}`);
 
   let html = source;
-  const standaloneLabels = new Set(['week', 'year', 'history']);
+  const standaloneLabels = new Set(['week', 'month', 'year', 'history']);
   const replacements = Object.keys(english)
     .filter((key) => !standaloneLabels.has(key))
     .sort((a, b) => english[b].length - english[a].length);
@@ -73,6 +73,7 @@ function buildLocale(locale) {
 
   html = html
     .replaceAll('>Week<', `>${copy.week}<`)
+    .replaceAll('>Month<', `>${copy.month}<`)
     .replaceAll('>Year<', `>${copy.year}<`)
     .replaceAll('>History<', `>${copy.history}<`)
     .replace('>Skip to content<', `>${locale.skip}<`)
@@ -92,11 +93,11 @@ function buildLocale(locale) {
     .replace('"url": "https://www.habitbit.app/"', `"url": "https://www.habitbit.app/${localePath}/"`)
     .replace('"inLanguage": "en"', `"inLanguage": "${lang}"`)
     .replace('<summary aria-label="Choose language">EN</summary>', `<summary aria-label="${locale.chooseLanguage}">${menu}</summary>`)
-    .replace(/<video muted loop playsinline preload="none" poster="assets\/screens\/02-habit-overview\.png" aria-label="[^"]+">\s*<source data-src="assets\/habitbit-app-preview-v2\.mp4" type="video\/mp4">\s*<\/video>/, `<img class="film-media" src="../assets/screens/${localePath}/02-habit-overview.png" alt="${locale.filmAlt}" width="1320" height="2868" loading="lazy">`)
+    .replace(/<video muted loop playsinline preload="none" poster="assets\/screens\/02-habit-overview\.png" aria-label="[^"]+">\s*<source data-src="assets\/habitbit-app-preview-v3\.mp4" type="video\/mp4">\s*<\/video>/, `<img class="film-media" src="../assets/screens/${localePath}/02-habit-overview.png" alt="${locale.filmAlt}" width="1320" height="2868" loading="lazy">`)
     .replaceAll('href="habitbit.png"', 'href="../habitbit.png"')
     .replaceAll('src="habitbit.png"', 'src="../habitbit.png"')
-    .replaceAll('href="styles.css?v=10"', 'href="../styles.css?v=10"')
-    .replaceAll('src="app.js?v=5"', 'src="../app.js?v=5"')
+    .replaceAll('href="styles.css?v=12"', 'href="../styles.css?v=12"')
+    .replaceAll('src="app.js?v=6"', 'src="../app.js?v=6"')
     .replaceAll('href="privacy.html"', 'href="../privacy.html"')
     .replaceAll('href="tos.html"', 'href="../tos.html"')
     .replace('alt="HabitBit weekly habit grid on iPhone"', `alt="${modes.week.alt}"`)
@@ -107,7 +108,7 @@ function buildLocale(locale) {
     .replace(/(href|src|poster)="assets\/screens\//g, `$1="../assets/screens/${localePath}/`);
 
   const modeJson = JSON.stringify(modes).replaceAll('<', '\\u003c');
-  html = html.replace('    <script src="../app.js?v=5" defer></script>', `    <script type="application/json" id="mode-translations">${modeJson}</script>\n    <script src="../app.js?v=5" defer></script>`);
+  html = html.replace('    <script src="../app.js?v=6" defer></script>', `    <script type="application/json" id="mode-translations">${modeJson}</script>\n    <script src="../app.js?v=6" defer></script>`);
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -140,7 +141,7 @@ for (const locale of localeData) buildLocale(locale);
 
 const allUrls = alternates.map(([, url]) => url);
 const alternateLinks = alternates.map(([lang, url]) => `    <xhtml:link rel="alternate" hreflang="${lang}" href="${url}"/>`).join('\n');
-const localizedEntries = allUrls.map((url) => `  <url>\n    <loc>${url}</loc>\n${alternateLinks}\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.habitbit.app/"/>\n    <lastmod>2026-09-16</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${url === 'https://www.habitbit.app/' ? '1.0' : '0.8'}</priority>\n  </url>`).join('\n');
+const localizedEntries = allUrls.map((url) => `  <url>\n    <loc>${url}</loc>\n${alternateLinks}\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.habitbit.app/"/>\n    <lastmod>2026-12-06</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${url === 'https://www.habitbit.app/' ? '1.0' : '0.8'}</priority>\n  </url>`).join('\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${localizedEntries}\n  <url><loc>https://www.habitbit.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>\n  <url><loc>https://www.habitbit.app/tos.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>\n</urlset>\n`;
 fs.writeFileSync(path.join(root, 'sitemap.xml'), sitemap);
 
