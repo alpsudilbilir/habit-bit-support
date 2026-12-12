@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-Hans" data-screen-base="../assets/screens/zh-hans/">
+<html lang="zh-hans">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>document.documentElement.classList.add('js');</script>
-    <title>HabitBit - 简洁直观的 iPhone 习惯追踪</title>
+    <title>HabitBit - 动力不会改变你的人生。习惯会。</title>
+    <meta name="theme-color" content="#08090a">
+
     <meta name="description" content="HabitBit 是一款简洁直观的 iPhone 习惯追踪与日常规划应用。通过网格、提醒、小组件、连续打卡和专注计时养成每日习惯。">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0c0d0e">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-itunes-app" content="app-id=6755720599">
     <link rel="canonical" href="https://www.habitbit.app/zh-hans/">
@@ -24,8 +24,6 @@
     <link rel="alternate" hreflang="x-default" href="https://www.habitbit.app/">
     <link rel="icon" type="image/png" href="../habitbit.png">
     <link rel="apple-touch-icon" href="../habitbit.png">
-    <link rel="preload" href="../assets/screens/zh-hans/02-habit-overview.png" as="image">
-    <link rel="stylesheet" href="../styles.css?v=13">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="HabitBit">
     <meta property="og:locale" content="zh_CN">
@@ -118,188 +116,223 @@
       ]
     }
     </script>
+
+    <link rel="stylesheet" href="../site.css?v=20">
+    <link rel="stylesheet" href="../guides/guides.css?v=5">
 </head>
 <body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="page-light" aria-hidden="true"></div>
-    <nav class="site-nav" aria-label="功能">
-        <a class="brand" href="#top" aria-label="HabitBit home">
-            <img src="../habitbit.png" alt="" width="42" height="42">
-            <span>HabitBit</span>
-        </a>
-        <div class="nav-links">
-            <a href="#proof">故事</a>
-            <a href="#experience">功能</a>
-            <a href="#how-it-works">使用方式</a>
-            <a href="#questions">FAQ</a>
-        </div>
-        <div class="nav-actions">
-            <details class="language-menu">
-                <summary aria-label="选择语言">中文</summary>
-                <div class="language-options">
-                    <a lang="en" href="https://www.habitbit.app/">English</a><a lang="tr" href="https://www.habitbit.app/tr/">Türkçe</a><a lang="de" href="https://www.habitbit.app/de/">Deutsch</a><a lang="fr" href="https://www.habitbit.app/fr/">Français</a><a lang="es" href="https://www.habitbit.app/es/">Español</a><a lang="it" href="https://www.habitbit.app/it/">Italiano</a><a lang="pt-BR" href="https://www.habitbit.app/pt-br/">Português</a><a lang="ja" href="https://www.habitbit.app/ja/">日本語</a><a lang="ko" href="https://www.habitbit.app/ko/">한국어</a><a lang="zh-Hans" href="https://www.habitbit.app/zh-hans/">简体中文</a>
+    <header class="nav">
+        <a class="nav-brand" href="#top"><img src="../habitbit.png" alt="" width="30" height="30"><span>HabitBit</span></a>
+        <nav class="nav-links" aria-label="Primary">
+            <a href="#hero">应用</a>
+            <a href="#story">故事</a>
+            <a href="#zoom">使用方式</a>
+            <a href="#features">功能</a>
+            <a href="#guides">指南</a>
+            <a href="#faq">常见问题</a>
+        </nav>
+        <a class="pill pill-small" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener">获取应用</a>
+    </header>
+
+    <main>
+        <!-- 1. Welcome: wordmark over a habit wall that fills on load -->
+        <section class="intro" id="top">
+            <div class="dots" aria-hidden="true"></div>
+            <div class="wall-wrap" aria-hidden="true"><div class="wall" id="wall"></div></div>
+            <div class="welcome">
+                <p class="kicker mask"><span>欢迎来到</span></p>
+                <h1 class="wordmark mask"><span>HabitBit</span></h1>
+            </div>
+            <a class="scroll-hint" href="#hero">向下滚动</a>
+        </section>
+
+        <!-- 2. Slogan + the app itself -->
+        <section class="hero" id="hero">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <h2 class="mega">
+                    <span class="mask"><span>动力</span></span>
+                    <span class="mask"><span class="dim">不会改变</span></span>
+                    <span class="mask"><span class="dim">你的人生。</span></span>
+                    <span class="mask"><span>习惯会。</span></span>
+                </h2>
+                <a class="pill" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>在 App Store 下载</a>
+            </div>
+            <div class="phone hero-phone">
+                <div class="phone-screen"><video class="autoplay" muted loop playsinline preload="metadata" poster="../app-film-poster.jpg" aria-label="使用中的 HabitBit：月度面板、逐渐填满的一年和今天的打卡"><source src="../app-film.mp4" type="video/mp4"></video></div>
+            </div>
+        </section>
+
+        <!-- 2. Story (About) -->
+        <section class="story" id="story">
+            <div class="card-white">
+                <div class="story-top">
+                    <img class="story-logo" src="../habitbit.png" alt="" width="84" height="84">
+                    <h2 class="mega-dark">
+                        <span class="mask"><span>每一天</span></span>
+                        <span class="mask right"><span>都是一个 bit。</span></span>
+                    </h2>
                 </div>
-            </details>
-            <a class="nav-download" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer">下载应用</a>
-        </div>
-    </nav>
-
-    <main id="main">
-        <section class="hero" id="top" aria-labelledby="hero-title">
-            <div class="hero-grid" id="hero-grid" aria-hidden="true"></div>
-            <div class="hero-shade" aria-hidden="true"></div>
-            <div class="hero-copy reveal">
-                <p class="eyebrow">iPhone 视觉习惯追踪应用</p>
-                <h1 id="hero-title">动力会消退，<br>习惯会留下。</h1>
-                <p class="hero-lede">专为 iPhone 打造的简洁视觉习惯追踪应用。轻点一次即可打卡，在周、月与年度网格中看见你的日常节奏与持续进展。</p>
-                <a class="app-store-button" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="下载应用: HabitBit">
-                    <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z"/></svg>
-                    <span><small>下载自</small><strong>App Store</strong></span>
-                </a>
-                <p class="hero-note">无需账号。没有干扰。你的习惯记录仅保存在本机。</p>
-            </div>
-            <a class="scroll-cue" href="#proof" aria-label="查看全年"><span>查看全年</span><span aria-hidden="true">↓</span></a>
-        </section>
-
-        <section class="proof" id="proof" aria-labelledby="proof-title">
-            <div class="section-shell proof-copy reveal">
-                <p class="eyebrow dark">我们的故事</p>
-                <h2 id="proof-title">每一天，都是一个 bit。</h2>
-                <div class="proof-story">
-                    <p>大多数习惯应用只是清单。你勾选一格，午夜清单就会重置，昨天的努力随之消失。</p>
-                    <p>人们放弃，很少是因为失败，而是因为看不到效果。第七天看起来和第一天没有两样。</p>
-                    <p>HabitBit 的初衷，是不让任何一天消失。你完成的每一天都会变成一个 bit——一个小方块。方块汇成周，周汇成月，一整年的努力最终变成一幅一眼就能看懂的图。</p>
-                    <p>你不需要每天都有动力，只需要看到它一点一点地累积。</p>
-                    <p class="story-signoff">Habits will.</p>
-                </div>
-            </div>
-            <div class="year-stage" aria-label="一年的坚持，应该看得见。">
-                <div class="year-grid" id="year-grid" aria-hidden="true"></div>
-                <div class="year-caption"><strong>365</strong><span>不必每天如此，依然是你的进步。</span></div>
+                <p class="story-lead">清单在午夜清零。<em>方格不会。</em></p>
             </div>
         </section>
 
-        <section class="film" aria-labelledby="film-title">
-            <img class="film-media" src="../assets/screens/zh-hans/02-habit-overview.png" alt="HabitBit 在 iPhone 上展示可视化习惯追踪" width="1320" height="2868" loading="lazy">
-            <div class="film-overlay" aria-hidden="true"></div>
-            <div class="film-copy section-shell reveal">
-                <p class="eyebrow">为再次回来而设计。</p>
-                <h2 id="film-title">今天轻点一下。<br>明天看见完整故事。</h2>
-            </div>
-        </section>
-
-        <section class="experience" id="experience" aria-labelledby="experience-title">
-            <div class="section-shell experience-heading reveal">
-                <p class="eyebrow dark">一个习惯，每种距离。</p>
-                <h2 id="experience-title">关注今天。<br>需要全局时，再拉远视角。</h2>
-            </div>
-            <div class="mode-explorer section-shell">
-                <div class="mode-copy reveal">
-                    <div class="mode-control" role="tablist" aria-label="一个习惯，每种距离。">
-                        <button type="button" role="tab" aria-selected="true" data-mode="week">周</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="month">月</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="year">年</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="detail">历史</button>
+        <!-- 3. One tap → week → month → year, scrubbed by scroll -->
+        <section class="zoom" id="zoom">
+            <div class="zoom-stage">
+                <div class="zoom-copy">
+                    <p class="kicker">使用方式</p>
+                    <div class="zoom-words" id="zoom-words">
+                        <h2 class="mega step-word"><span class="mask"><span>轻点一下。</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>一周。</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>一个月。</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>一年。</span></span></h2>
                     </div>
-                    <p class="mode-kicker" id="mode-kicker">本周</p>
-                    <h3 id="mode-title">让下一次打卡毫不费力。</h3>
-                    <p id="mode-description">聚焦的周视图让你关注今天，同时不丢失正在形成的节奏。</p>
+                    <canvas class="zoom-grid" id="zoom-grid" aria-hidden="true"></canvas>
                 </div>
-                <div class="device-stage reveal">
-                    <div class="device" aria-live="polite">
-                        <img id="mode-image" src="../assets/screens/zh-hans/07-weekly-view.png" alt="iPhone 上的 HabitBit 周习惯网格" width="1320" height="2868">
+                <div class="phone zoom-phone">
+                    <div class="phone-screen">
+                        <img class="zoom-shot is-on" src="../screens/detail.jpg" alt="A habit checked in for today, with its monthly history" loading="lazy">
+                        <img class="zoom-shot" src="../screens/week.jpg" alt="The week view with today's check-ins" loading="lazy">
+                        <img class="zoom-shot" src="../screens/month.jpg" alt="Monthly habit grids" loading="lazy">
+                        <img class="zoom-shot" src="../screens/year.jpg" alt="A full year of habits" loading="lazy">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="product-stories" aria-label="功能">
-            <article class="story story-dark">
-                <div class="story-media reveal"><div class="device device-small"><img src="../assets/screens/zh-hans/05-statistics.png" alt="了解是什么让你持续回来。" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow">看见规律，而不是压力</p>
-                    <h2>了解是什么让你持续回来。</h2>
-                    <p>无需把日常变成表格，也能查看连续打卡、完成率和长期规律。</p>
-                    <ul><li>当前与最佳连续记录</li><li>完成趋势与分布</li><li>周、月、年完整视角</li></ul>
-                </div>
-            </article>
-            <article class="story story-light story-reverse">
-                <div class="story-media reveal"><div class="device device-small"><img src="../assets/screens/zh-hans/04-pomodoro-focus.png" alt="给习惯一个真正发生的时刻。" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow dark">从想法到专注</p>
-                    <h2>给习惯一个真正发生的时刻。</h2>
-                    <p>当一个打卡不只是轻点一下时，使用内置专注计时器。设定时长并开始，完成后再回到习惯面板。</p>
-                </div>
-            </article>
-            <article class="story story-dark">
-                <div class="story-media reveal"><div class="device device-small"><img src="../assets/screens/zh-hans/03-home-screen-widgets.png" alt="你的习惯不必藏在应用里。" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow">在正确的时刻出现</p>
-                    <h2>你的习惯不必藏在应用里。</h2>
-                    <p>主屏幕和锁定屏幕小组件让下一步始终可见。还可以按适合习惯的日期和时间设置提醒。</p>
-                </div>
-            </article>
-        </section>
-
-        <section class="how-it-works" id="how-it-works" aria-labelledby="how-title">
-            <div class="section-shell how-heading reveal">
-                <p class="eyebrow dark">为坚持而生的可视化系统</p>
-                <h2 id="how-title">HabitBit 如何使用？</h2>
-                <p>HabitBit 是一款简洁的 iPhone 每日习惯追踪与日常规划应用。它把一点打卡变成清晰的周、月、年网格，让你不必增加日常负担，也能管理连续记录和目标。</p>
+        <!-- 4. Features -->
+        <section class="features" id="features">
+            <div class="features-head">
+                <h2 class="mega">
+                    <span class="mask"><span>为坚持</span></span>
+                    <span class="mask right"><span>而生。</span></span>
+                </h2>
             </div>
-            <div class="section-shell how-steps">
-                <article class="reveal"><span>01</span><h3>创建习惯</h3><p>为每项想养成的日常选择名称、图标、颜色、计划和可选提醒。</p></article>
-                <article class="reveal"><span>02</span><h3>每天打卡</h3><p>一点即可完成习惯。每次完成都会成为可视化历史中的一个方格。</p></article>
-                <article class="reveal"><span>03</span><h3>看见规律</h3><p>切换周、月、年视图，了解连续打卡、中断日期和长期坚持情况。</p></article>
+            <div class="cards">
+                <article class="card" style="--c:#10B981"><i class="sq"></i><h3>小组件</h3><p>主屏幕。锁定屏幕。始终在眼前。</p></article>
+                <article class="card" style="--c:#FFCC00"><i class="sq"></i><h3>专注计时器</h3><p>二十五分钟。然后，一个方格。</p></article>
+                <article class="card" style="--c:#5AC8FA"><i class="sq"></i><h3>统计</h3><p>连续记录、完成率、规律。仅此而已。</p></article>
+                <article class="card" style="--c:#A78BFA"><i class="sq"></i><h3>提醒</h3><p>你的日子。你的时间。</p></article>
+                <article class="card" style="--c:#FF8A5B"><i class="sq"></i><h3>由你定制</h3><p>你的图标。你的颜色。你的方格。</p></article>
+                <article class="card" style="--c:#E06C5F"><i class="sq"></i><h3>私密</h3><p>无需账户。数据留在你的设备上。</p></article>
+            </div>
+            <div class="phones-row">
+                <div class="phone tilt-l"><div class="phone-screen"><img src="../screens/widgets.jpg" alt="HabitBit widgets on a dark Home Screen" loading="lazy"></div></div>
+                <div class="phone tilt-c"><div class="phone-screen"><img src="../screens/stats.jpg" alt="HabitBit statistics" loading="lazy"></div></div>
+                <div class="phone tilt-r"><div class="phone-screen"><img src="../screens/focus.jpg" alt="HabitBit focus timer" loading="lazy"></div></div>
             </div>
         </section>
 
-        <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-            <div class="section-shell privacy-layout">
-                <div class="privacy-copy reveal"><p class="eyebrow dark">默认保护隐私</p><h2 id="privacy-title">你的习惯属于你。<br>它们可以一直如此。</h2></div>
-                <div class="privacy-details reveal">
-                    <p>HabitBit 无需账户。习惯名称、备注和完成记录均保存在你的设备本地。</p>
-                    <dl><div><dt>账户</dt><dd>无需账户</dd></div><div><dt>习惯记录</dt><dd>保存在设备上</dd></div><div><dt>使用情况分析</dt><dd>已关闭，不收集数据。</dd></div></dl>
-                    <a class="text-link" href="../privacy.html">阅读完整隐私政策 <span aria-hidden="true">→</span></a>
-                </div>
+        <!-- 5. Film -->
+        <section class="film">
+            <div class="film-copy">
+                <h2 class="mega">
+                    <span class="mask"><span>一整年，</span></span>
+                    <span class="mask"><span>一眼看全。</span></span>
+                </h2>
+            </div>
+            <div class="phone film-phone">
+                <div class="phone-screen"><video id="film" class="autoplay" muted loop playsinline preload="none" poster="../habitbit-ad-poster.jpg"><source src="../habitbit-ad.mp4" type="video/mp4"></video></div>
             </div>
         </section>
 
-        <section class="questions" id="questions" aria-labelledby="questions-title">
-            <div class="section-shell questions-layout">
-                <div class="questions-heading reveal"><p class="eyebrow dark">开始前了解一下</p><h2 id="questions-title">第一次打卡前，你可能想知道。</h2></div>
-                <div class="faq reveal">
-                    <details><summary>HabitBit 是什么？</summary><p>HabitBit 是一款简洁直观的 iPhone 习惯追踪与日常规划应用。每日打卡会形成周、月、年网格，让日常、连续记录和长期进度一目了然。</p></details>
-                    <details><summary>需要注册账户吗？</summary><p>不需要。无需创建账户即可开始记录。习惯数据保存在你的设备本地。</p></details>
-                    <details><summary>可以追踪哪些内容？</summary><p>无论是运动、阅读、喝水、学习、正念，还是任何重复行动，都可以作为每日习惯、连续打卡、目标和日常计划来管理。每个习惯都能设置独立的图标、颜色、计划和提醒。</p></details>
-                    <details><summary>有小组件、提醒和专注计时器吗？</summary><p>有。HabitBit 提供主屏幕和锁定屏幕小组件、定时提醒，以及番茄钟式专注计时器。</p></details>
-                    <details><summary>HabitBit 免费吗？</summary><p>HabitBit 可免费下载和使用。可选的 Pro 购买可解锁无限习惯、高级统计、Pro 小组件、文件导入导出及更多主题颜色。可用方案和当地价格会在应用内显示。</p></details>
-                </div>
+        <!-- 6. Numbers -->
+        <section class="numbers">
+            <div class="num"><strong data-count="1">1</strong><span>次轻点即可打卡</span></div>
+            <div class="num"><strong data-count="365">365</strong><span>天尽在一屏</span></div>
+            <div class="num"><strong data-count="0">0</strong><span>个账户</span></div>
+            <div class="num"><strong data-count="10">10</strong><span>种语言</span></div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <!-- Guides (generated by guides/_build.py) -->
+        <section class="guides-home" id="guides">
+            <div class="guides-home-head">
+                <p class="kicker">指南</p>
+                <h2 class="mega">学会习惯，<br>而不只是应用。</h2>
+            </div>
+            <div class="guide-grid"><a class="guide-card" href="../guides/how-to-start-a-small-habit/" style="--c:#10B981">
+    <div class="guide-cover"><img src="../guides/img/start-small-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Guide</p>
+        <h3>How to start a small habit you can actually repeat</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a><a class="guide-card" href="../guides/how-long-does-it-take-to-form-a-habit/" style="--c:#5AC8FA">
+    <div class="guide-cover"><img src="../guides/img/how-long-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Habit science</p>
+        <h3>How long does it take to form a habit?</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a><a class="guide-card" href="../guides/what-happens-when-you-miss-a-day/" style="--c:#FFCC00">
+    <div class="guide-cover"><img src="../guides/img/miss-a-day-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Habit science</p>
+        <h3>What happens when you miss a day of a habit?</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a></div>
+            <a class="all-guides" href="../guides/">全部指南（英文） <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="faq" id="faq">
+            <h2 class="mega"><span class="mask"><span>值得了解。</span></span></h2>
+            <div class="faq-list">
+                <details><summary>HabitBit 是什么？</summary><p>一款 iPhone 视觉化习惯追踪应用。每日打卡会汇聚成周、月、年方格，让你轻松看到日常习惯、连续记录和长期进步。</p></details>
+                <details><summary>需要账户吗？</summary><p>不需要。无需创建账户即可开始。习惯记录保存在你的设备本地。</p></details>
+                <details><summary>可以追踪什么？</summary><p>运动、阅读、喝水、学习、冥想，或任何重复的行动。每个习惯都有自己的图标、颜色、计划和提醒。</p></details>
+                <details><summary>HabitBit 免费吗？</summary><p>HabitBit 可免费下载和使用。可选的 Pro 购买可解锁无限习惯、高级统计、Pro 小组件、导出与导入以及更多主题颜色。</p></details>
             </div>
         </section>
 
-        <section class="final-cta" aria-labelledby="final-title">
+        <!-- Reviews: real App Store reviews only, quoted as written (Turkish ones translated, original shown) -->
+        <section class="reviews" id="reviews">
+            <div class="reviews-head">
+                <p class="kicker">来自 App Store</p>
+                <h2 class="mega">早期用户，<br>亲口说。</h2>
+            </div>
+            <div class="review-grid">
+                <figure class="review">
+                    <span class="stars" aria-label="5 星（满分 5 星）">★★★★★</span>
+                    <p class="review-title">Spectacular!</p>
+                    <blockquote><p>“I didn’t expect those results at the very beginning!”</p></blockquote>
+                    <figcaption>anlglgr · App Store</figcaption>
+                </figure>
+                <figure class="review">
+                    <span class="stars" aria-label="5 星（满分 5 星）">★★★★★</span>
+                    <p class="review-title">恭喜</p>
+                    <blockquote><p>“一款会让我的生活更轻松的应用。谢谢。”</p></blockquote>
+                    <figcaption>Virtualinho · App Store · 译自土耳其语</figcaption>
+                </figure>
+                <figure class="review">
+                    <span class="stars" aria-label="5 星（满分 5 星）">★★★★★</span>
+                    <p class="review-title">好用！</p>
+                    <blockquote><p>“它帮助我完成每天的日常检查。很棒。”</p></blockquote>
+                    <figcaption>kajdjskakfjd · App Store · 译自土耳其语</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 8. Final -->
+        <section class="final">
             <div class="final-grid" id="final-grid" aria-hidden="true"></div>
-            <div class="final-copy reveal">
-                <img src="../habitbit.png" alt="" width="78" height="78">
-                <h2 id="final-title">从一个方格开始。</h2>
-                <p>剩下的，由每次回来继续书写。</p>
-                <a class="app-store-button light" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="下载应用: HabitBit">
-                    <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z"/></svg>
-                    <span><small>下载自</small><strong>App Store</strong></span>
-                </a>
-            </div>
+            <h2 class="mega center"><span class="mask"><span>从一个方格</span></span><span class="mask"><span>开始。</span></span></h2>
+            <a class="pill" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>在 App Store 下载</a>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-inner">
-            <a class="brand footer-brand" href="#top"><img src="../habitbit.png" alt="" width="36" height="36"><span>HabitBit</span></a>
-            <div class="footer-links"><a href="../privacy.html">隐私</a><a href="../tos.html">条款</a><a href="mailto:alpsudilbilir@gmail.com">支持</a></div>
-            <p>© <span id="current-year">2026</span> HabitBit. 由 Alpsu Dilbilir 开发。</p>
+    <footer class="footer">
+        <div class="footer-row">
+            <a href="mailto:alpsudilbilir@gmail.com" class="footer-mail">支持</a>
+            <div class="footer-links"><a href="../privacy.html">隐私</a><a href="../tos.html">条款</a><a href="#top">回到顶部</a></div>
         </div>
+        <nav class="lang-switch" aria-label="Language"><a href="../" hreflang="en" lang="en">English</a><a href="../tr/" hreflang="tr" lang="tr">Türkçe</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../it/" hreflang="it" lang="it">Italiano</a><a href="../pt-br/" hreflang="pt-br" lang="pt-br">Português (Brasil)</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../zh-hans/" hreflang="zh-hans" lang="zh-hans" aria-current="page">简体中文</a></nav>
+        <p class="giant" aria-hidden="true">HabitBit</p>
+        <p class="footer-copy">© 2026 HabitBit。由 Alpsu Dilbilir 制作。动力不会改变你的人生。习惯会。</p>
     </footer>
-    <script type="application/json" id="mode-translations">{"week":{"alt":"iPhone 上的 HabitBit 周习惯网格","kicker":"本周","title":"让下一次打卡毫不费力。","description":"聚焦的周视图让你关注今天，同时不丢失正在形成的节奏。"},"year":{"alt":"iPhone 上的 HabitBit 年度习惯网格","kicker":"今年","title":"一眼看见你的坚持。","description":"年度视图把数百个小决定变成一份清晰展示进度的可视化记录。"},"detail":{"alt":"iPhone 上的 HabitBit 习惯历史","kicker":"习惯历史","title":"看见每个方格背后的故事。","description":"回顾完成记录和备注，了解一个习惯如何随时间逐渐成长。"},"month":{"alt":"iPhone 上的 HabitBit 月度习惯网格","kicker":"本月","title":"每个习惯，各有其色。","description":"七列月度网格一目了然地呈现每个日常——填满的日子、留白的日子，以及其间安静的节奏。"}}</script>
-    <script src="../app.js?v=6" defer></script>
+
+    <script src="../site.js?v=9" defer></script>
 </body>
 </html>
