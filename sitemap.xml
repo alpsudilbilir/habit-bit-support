@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.habitbit.app/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.habitbit.app/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.habitbit.app/"/>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -172,4 +172,46 @@
   </url>
   <url><loc>https://www.habitbit.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.habitbit.app/tos.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url>
+    <loc>https://www.habitbit.app/guides/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/how-to-start-a-small-habit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/how-long-does-it-take-to-form-a-habit/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/what-happens-when-you-miss-a-day/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/why-visual-habit-trackers-work/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/habit-stacking/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.habitbit.app/guides/pomodoro-technique-for-habits/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

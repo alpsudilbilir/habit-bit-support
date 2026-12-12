@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en" data-screen-base="assets/screens/">
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>document.documentElement.classList.add('js');</script>
-    <title>HabitBit - Simple Visual Habit Tracker for iPhone</title>
-    <meta name="description" content="HabitBit is a simple visual habit tracker for iPhone. Build daily routines with progress grids, reminders, widgets, streaks and focus sessions.">
+    <title>HabitBit - Motivation will not change your life. Habits will.</title>
+    <meta name="description" content="HabitBit is a visual habit tracker for iPhone. One tap a day becomes a square, squares become weeks, months and a year of progress you can see at a glance.">
+    <meta name="theme-color" content="#08090a">
+    <link rel="icon" type="image/png" href="habitbit.png">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0c0d0e">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-itunes-app" content="app-id=6755720599">
     <link rel="canonical" href="https://www.habitbit.app/">
@@ -22,13 +22,10 @@
     <link rel="alternate" hreflang="ko" href="https://www.habitbit.app/ko/">
     <link rel="alternate" hreflang="zh-Hans" href="https://www.habitbit.app/zh-hans/">
     <link rel="alternate" hreflang="x-default" href="https://www.habitbit.app/">
-    <link rel="icon" type="image/png" href="habitbit.png">
     <link rel="apple-touch-icon" href="habitbit.png">
-    <link rel="preload" href="assets/screens/02-habit-overview.png" as="image">
-    <link rel="stylesheet" href="styles.css?v=12">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="HabitBit">
-    <meta property="og:title" content="HabitBit - Simple Visual Habit Tracker for iPhone">
+    <meta property="og:title" content="HabitBit - Motivation will not change your life. Habits will.">
     <meta property="og:description" content="A simple daily habit tracker and routine planner with weekly, monthly and yearly progress grids.">
     <meta property="og:url" content="https://www.habitbit.app/">
     <meta property="og:image" content="https://www.habitbit.app/assets/screens/02-habit-overview.png">
@@ -66,182 +63,221 @@
       ]
     }
     </script>
+    <link rel="stylesheet" href="site.css?v=19">
+    <link rel="stylesheet" href="guides/guides.css?v=5">
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="page-light" aria-hidden="true"></div>
-    <nav class="site-nav" aria-label="Primary navigation">
-        <a class="brand" href="#top" aria-label="HabitBit home">
-            <img src="habitbit.png" alt="" width="42" height="42">
-            <span>HabitBit</span>
-        </a>
-        <div class="nav-links">
-            <a href="#experience">Features</a>
-            <a href="#how-it-works">How it works</a>
-            <a href="#questions">FAQ</a>
-        </div>
-        <div class="nav-actions">
-            <details class="language-menu">
-                <summary aria-label="Choose language">EN</summary>
-                <div class="language-options">
-                    <a lang="en" href="https://www.habitbit.app/">English</a><a lang="tr" href="https://www.habitbit.app/tr/">Türkçe</a><a lang="de" href="https://www.habitbit.app/de/">Deutsch</a><a lang="fr" href="https://www.habitbit.app/fr/">Français</a><a lang="es" href="https://www.habitbit.app/es/">Español</a><a lang="it" href="https://www.habitbit.app/it/">Italiano</a><a lang="pt-BR" href="https://www.habitbit.app/pt-br/">Português</a><a lang="ja" href="https://www.habitbit.app/ja/">日本語</a><a lang="ko" href="https://www.habitbit.app/ko/">한국어</a><a lang="zh-Hans" href="https://www.habitbit.app/zh-hans/">简体中文</a>
+    <header class="nav">
+        <a class="nav-brand" href="#top"><img src="habitbit.png" alt="" width="30" height="30"><span>HabitBit</span></a>
+        <nav class="nav-links" aria-label="Primary">
+            <a href="#hero">App</a>
+            <a href="#story">Story</a>
+            <a href="#zoom">How it works</a>
+            <a href="#features">Features</a>
+            <a href="#guides">Guides</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <a class="pill pill-small" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener">Get the app</a>
+    </header>
+
+    <main>
+        <!-- 1. Welcome: wordmark over a habit wall that fills on load -->
+        <section class="intro" id="top">
+            <div class="dots" aria-hidden="true"></div>
+            <div class="wall-wrap" aria-hidden="true"><div class="wall" id="wall"></div></div>
+            <div class="welcome">
+                <p class="kicker mask"><span>Welcome to</span></p>
+                <h1 class="wordmark mask"><span>HabitBit</span></h1>
+            </div>
+            <a class="scroll-hint" href="#hero">Scroll</a>
+        </section>
+
+        <!-- 2. Slogan + the app itself -->
+        <section class="hero" id="hero">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <h2 class="mega">
+                    <span class="mask"><span>Motivation</span></span>
+                    <span class="mask"><span class="dim">will not change</span></span>
+                    <span class="mask"><span class="dim">your life.</span></span>
+                    <span class="mask"><span>Habits will.</span></span>
+                </h2>
+                <a class="pill" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download on the App Store</a>
+            </div>
+            <div class="phone hero-phone">
+                <div class="phone-screen"><video class="autoplay" muted loop playsinline preload="metadata" poster="app-film-poster.jpg" aria-label="HabitBit in use: the monthly board, a year filling in, and today's check-ins"><source src="app-film.mp4" type="video/mp4"></video></div>
+            </div>
+        </section>
+
+        <!-- 2. Story (About) -->
+        <section class="story" id="story">
+            <div class="card-white">
+                <div class="story-top">
+                    <img class="story-logo" src="habitbit.png" alt="" width="84" height="84">
+                    <h2 class="mega-dark">
+                        <span class="mask"><span>Every day</span></span>
+                        <span class="mask right"><span>is a bit.</span></span>
+                    </h2>
                 </div>
-            </details>
-            <a class="nav-download" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer">Get the app</a>
-        </div>
-    </nav>
-
-    <main id="main">
-        <section class="hero" id="top" aria-labelledby="hero-title">
-            <div class="hero-grid" id="hero-grid" aria-hidden="true"></div>
-            <div class="hero-shade" aria-hidden="true"></div>
-            <div class="hero-copy reveal">
-                <p class="eyebrow">Visual habit tracker for iPhone</p>
-                <h1 id="hero-title">The days add up.</h1>
-                <p class="hero-lede">A simple visual habit tracker for iPhone. Check in with one tap and see your routine, streaks and progress across a week, a month or an entire year.</p>
-                <a class="app-store-button" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="Download HabitBit on the App Store">
-                    <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z"/></svg>
-                    <span><small>Download on the</small><strong>App Store</strong></span>
-                </a>
-                <p class="hero-note">No account. No noise. Your habit records stay on your device.</p>
-            </div>
-            <a class="scroll-cue" href="#proof" aria-label="Explore HabitBit"><span>See the year</span><span aria-hidden="true">↓</span></a>
-        </section>
-
-        <section class="proof" id="proof" aria-labelledby="proof-title">
-            <div class="section-shell proof-copy reveal">
-                <p class="eyebrow dark">The idea behind HabitBit</p>
-                <h2 id="proof-title">A year should look like something.</h2>
-                <p>Motivation is difficult to remember. Progress is easier to trust when every day leaves a mark.</p>
-            </div>
-            <div class="year-stage" aria-label="A 365-day habit grid filling over time">
-                <div class="year-grid" id="year-grid" aria-hidden="true"></div>
-                <div class="year-caption"><strong>365</strong><span>Not every day. Still your progress.</span></div>
+                <p class="story-lead">Lists reset at midnight. <em>Squares don’t.</em></p>
             </div>
         </section>
 
-        <section class="film" aria-labelledby="film-title">
-            <video muted loop playsinline preload="none" poster="assets/screens/02-habit-overview.png" aria-label="HabitBit app preview showing visual habit tracking on iPhone">
-                <source data-src="assets/habitbit-app-preview-v3.mp4" type="video/mp4">
-            </video>
-            <div class="film-overlay" aria-hidden="true"></div>
-            <div class="film-copy section-shell reveal">
-                <p class="eyebrow">Designed around the return.</p>
-                <h2 id="film-title">One tap today.<br>The whole story tomorrow.</h2>
-            </div>
-        </section>
-
-        <section class="experience" id="experience" aria-labelledby="experience-title">
-            <div class="section-shell experience-heading reveal">
-                <p class="eyebrow dark">One habit. Every distance.</p>
-                <h2 id="experience-title">Stay close to today.<br>Zoom out when you need perspective.</h2>
-            </div>
-            <div class="mode-explorer section-shell">
-                <div class="mode-copy reveal">
-                    <div class="mode-control" role="tablist" aria-label="HabitBit views">
-                        <button type="button" role="tab" aria-selected="true" data-mode="week">Week</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="month">Month</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="year">Year</button>
-                        <button type="button" role="tab" aria-selected="false" data-mode="detail">History</button>
+        <!-- 3. One tap → week → month → year, scrubbed by scroll -->
+        <section class="zoom" id="zoom">
+            <div class="zoom-stage">
+                <div class="zoom-copy">
+                    <p class="kicker">How it works</p>
+                    <div class="zoom-words" id="zoom-words">
+                        <h2 class="mega step-word"><span class="mask"><span>One tap.</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>One week.</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>One month.</span></span></h2>
+                        <h2 class="mega step-word"><span class="mask"><span>One year.</span></span></h2>
                     </div>
-                    <p class="mode-kicker" id="mode-kicker">This week</p>
-                    <h3 id="mode-title">Make the next checkmark obvious.</h3>
-                    <p id="mode-description">A focused weekly board keeps today close without hiding the rhythm you are building.</p>
+                    <canvas class="zoom-grid" id="zoom-grid" aria-hidden="true"></canvas>
                 </div>
-                <div class="device-stage reveal">
-                    <div class="device" aria-live="polite">
-                        <img id="mode-image" src="assets/screens/07-weekly-view.png" alt="HabitBit weekly habit grid on iPhone" width="1320" height="2868">
+                <div class="phone zoom-phone">
+                    <div class="phone-screen">
+                        <img class="zoom-shot is-on" src="screens/detail.jpg" alt="A habit checked in for today, with its monthly history" loading="lazy">
+                        <img class="zoom-shot" src="screens/week.jpg" alt="The week view with today's check-ins" loading="lazy">
+                        <img class="zoom-shot" src="screens/month.jpg" alt="Monthly habit grids" loading="lazy">
+                        <img class="zoom-shot" src="screens/year.jpg" alt="A full year of habits" loading="lazy">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="product-stories" aria-label="HabitBit features">
-            <article class="story story-dark">
-                <div class="story-media reveal"><div class="device device-small"><img src="assets/screens/05-statistics.png" alt="HabitBit statistics showing streaks and completion distribution" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow">Patterns, not pressure</p>
-                    <h2>Understand what helps you return.</h2>
-                    <p>See streaks, completion rates and longer-term patterns without turning your routine into a spreadsheet.</p>
-                    <ul><li>Current and best streaks</li><li>Completion trends and distribution</li><li>Weekly, monthly and yearly context</li></ul>
-                </div>
-            </article>
-            <article class="story story-light story-reverse">
-                <div class="story-media reveal"><div class="device device-small"><img src="assets/screens/04-pomodoro-focus.png" alt="HabitBit focus timer for a journaling habit" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow dark">From intention to focus</p>
-                    <h2>Give the habit a place to happen.</h2>
-                    <p>Use the built-in focus timer when a checkmark needs more than a tap. Set the duration, begin, and return to your board when the work is done.</p>
-                </div>
-            </article>
-            <article class="story story-dark">
-                <div class="story-media reveal"><div class="device device-small"><img src="assets/screens/03-home-screen-widgets.png" alt="HabitBit widgets on the iPhone home and lock screens" loading="lazy" width="1320" height="2868"></div></div>
-                <div class="story-copy reveal">
-                    <p class="eyebrow">Present at the right moment</p>
-                    <h2>Your habits do not have to hide inside an app.</h2>
-                    <p>Home screen and lock screen widgets keep the next action visible. Reminders can be scheduled for the days and times that fit the habit.</p>
-                </div>
-            </article>
-        </section>
-
-        <section class="how-it-works" id="how-it-works" aria-labelledby="how-title">
-            <div class="section-shell how-heading reveal">
-                <p class="eyebrow dark">A visual system for consistency</p>
-                <h2 id="how-title">How HabitBit works.</h2>
-                <p>HabitBit is a simple daily habit tracker and routine planner for iPhone. It turns one-tap check-ins into clear weekly, monthly and yearly progress grids, helping you follow streaks and goals without adding complexity to your routine.</p>
+        <!-- 4. Features -->
+        <section class="features" id="features">
+            <div class="features-head">
+                <h2 class="mega">
+                    <span class="mask"><span>Built for</span></span>
+                    <span class="mask right"><span>the return.</span></span>
+                </h2>
             </div>
-            <div class="section-shell how-steps">
-                <article class="reveal"><span>01</span><h3>Create your habits</h3><p>Choose a name, icon, colour, schedule and optional reminder for each routine you want to build.</p></article>
-                <article class="reveal"><span>02</span><h3>Check in each day</h3><p>Mark a habit complete with one tap. Every completion becomes a square in its visual history.</p></article>
-                <article class="reveal"><span>03</span><h3>See the pattern</h3><p>Switch between weekly, monthly and yearly views to understand streaks, missed days and long-term consistency.</p></article>
+            <div class="cards">
+                <article class="card" style="--c:#10B981"><i class="sq"></i><h3>Widgets</h3><p>Home Screen. Lock Screen. Always in sight.</p></article>
+                <article class="card" style="--c:#FFCC00"><i class="sq"></i><h3>Focus timer</h3><p>Twenty-five minutes. Then a square.</p></article>
+                <article class="card" style="--c:#5AC8FA"><i class="sq"></i><h3>Statistics</h3><p>Streaks, rates, patterns. Nothing more.</p></article>
+                <article class="card" style="--c:#A78BFA"><i class="sq"></i><h3>Reminders</h3><p>Your days. Your times.</p></article>
+                <article class="card" style="--c:#FF8A5B"><i class="sq"></i><h3>Make it yours</h3><p>Your icon. Your colour. Your grid.</p></article>
+                <article class="card" style="--c:#E06C5F"><i class="sq"></i><h3>Private</h3><p>No account. Stays on your device.</p></article>
+            </div>
+            <div class="phones-row">
+                <div class="phone tilt-l"><div class="phone-screen"><img src="screens/widgets.jpg" alt="HabitBit widgets on a dark Home Screen" loading="lazy"></div></div>
+                <div class="phone tilt-c"><div class="phone-screen"><img src="screens/stats.jpg" alt="HabitBit statistics" loading="lazy"></div></div>
+                <div class="phone tilt-r"><div class="phone-screen"><img src="screens/focus.jpg" alt="HabitBit focus timer" loading="lazy"></div></div>
             </div>
         </section>
 
-        <section class="privacy" id="privacy" aria-labelledby="privacy-title">
-            <div class="section-shell privacy-layout">
-                <div class="privacy-copy reveal"><p class="eyebrow dark">Private by default</p><h2 id="privacy-title">Your habits are personal.<br>They can stay that way.</h2></div>
-                <div class="privacy-details reveal">
-                    <p>HabitBit does not require an account. Habit names, notes and completion records stay locally on your device.</p>
-                    <dl><div><dt>Account</dt><dd>Not required</dd></div><div><dt>Habit records</dt><dd>Stored on device</dd></div><div><dt>Usage analytics</dt><dd>Off. None collected.</dd></div></dl>
-                    <a class="text-link" href="privacy.html">Read the full privacy policy <span aria-hidden="true">→</span></a>
-                </div>
+        <!-- 5. Film -->
+        <section class="film">
+            <div class="film-copy">
+                <h2 class="mega">
+                    <span class="mask"><span>A year,</span></span>
+                    <span class="mask"><span>in one look.</span></span>
+                </h2>
+            </div>
+            <div class="phone film-phone">
+                <div class="phone-screen"><video id="film" class="autoplay" muted loop playsinline preload="none" poster="habitbit-ad-poster.jpg"><source src="habitbit-ad.mp4" type="video/mp4"></video></div>
             </div>
         </section>
 
-        <section class="questions" id="questions" aria-labelledby="questions-title">
-            <div class="section-shell questions-layout">
-                <div class="questions-heading reveal"><p class="eyebrow dark">Good to know</p><h2 id="questions-title">Questions before your first checkmark.</h2></div>
-                <div class="faq reveal">
-                    <details><summary>What is HabitBit?</summary><p>HabitBit is a simple visual habit tracker and routine planner for iPhone. Daily check-ins build into weekly, monthly and yearly grids, making routines, streaks and long-term progress easier to see.</p></details>
-                    <details><summary>Do I need an account?</summary><p>No. You can start tracking without creating an account. Habit records are stored locally on your device.</p></details>
-                    <details><summary>What can I track?</summary><p>HabitBit works as a daily habit tracker, streak tracker, goal tracker and routine planner for exercise, reading, hydration, study, mindfulness or any repeated action. Each habit can have its own icon, color, schedule and reminder.</p></details>
-                    <details><summary>Does it include widgets, reminders and a focus timer?</summary><p>Yes. HabitBit includes home screen and lock screen widgets, scheduled reminders and a Pomodoro-style focus timer.</p></details>
-                    <details><summary>Is HabitBit free?</summary><p>HabitBit is free to download and use. Optional Pro purchases unlock unlimited habits, advanced statistics, Pro widgets, file export and import, and additional theme colors. Available plans and local prices are shown in the app.</p></details>
-                </div>
+        <!-- 6. Numbers -->
+        <section class="numbers">
+            <div class="num"><strong data-count="1">1</strong><span>tap to check in</span></div>
+            <div class="num"><strong data-count="365">365</strong><span>days in one view</span></div>
+            <div class="num"><strong data-count="0">0</strong><span>accounts needed</span></div>
+            <div class="num"><strong data-count="10">10</strong><span>languages</span></div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <!-- Guides (generated by guides/_build.py) -->
+        <section class="guides-home" id="guides">
+            <div class="guides-home-head">
+                <p class="kicker">Guides</p>
+                <h2 class="mega">Learn the habit,<br>not just the app.</h2>
+            </div>
+            <div class="guide-grid"><a class="guide-card" href="guides/how-to-start-a-small-habit/" style="--c:#10B981">
+    <div class="guide-cover"><img src="guides/img/start-small-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Guide</p>
+        <h3>How to start a small habit you can actually repeat</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a><a class="guide-card" href="guides/how-long-does-it-take-to-form-a-habit/" style="--c:#5AC8FA">
+    <div class="guide-cover"><img src="guides/img/how-long-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Habit science</p>
+        <h3>How long does it take to form a habit?</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a><a class="guide-card" href="guides/what-happens-when-you-miss-a-day/" style="--c:#FFCC00">
+    <div class="guide-cover"><img src="guides/img/miss-a-day-800.jpg?v=3" alt="" width="800" height="450" loading="lazy"></div>
+    <div class="guide-meta">
+        <p class="guide-label">Habit science</p>
+        <h3>What happens when you miss a day of a habit?</h3>
+        <p class="guide-info">3 min read · Dec 12, 2026</p>
+    </div>
+</a></div>
+            <a class="all-guides" href="guides/">All guides <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="faq" id="faq">
+            <h2 class="mega"><span class="mask"><span>Good to know.</span></span></h2>
+            <div class="faq-list">
+                <details><summary>What is HabitBit?</summary><p>A visual habit tracker for iPhone. Daily check-ins build into weekly, monthly and yearly grids, so routines, streaks and long-term progress are easy to see.</p></details>
+                <details><summary>Do I need an account?</summary><p>No. You can start without creating an account. Habit records are stored locally on your device.</p></details>
+                <details><summary>What can I track?</summary><p>Exercise, reading, water, study, meditation or any repeated action. Each habit gets its own icon, colour, schedule and reminder.</p></details>
+                <details><summary>Is HabitBit free?</summary><p>HabitBit is free to download and use. Optional Pro purchases unlock unlimited habits, advanced statistics, Pro widgets, export and import, and more theme colours.</p></details>
             </div>
         </section>
 
-        <section class="final-cta" aria-labelledby="final-title">
+        <!-- Reviews: real App Store reviews only, quoted as written (Turkish ones translated, original shown) -->
+        <section class="reviews" id="reviews">
+            <div class="reviews-head">
+                <p class="kicker">From the App Store</p>
+                <h2 class="mega">Early users,<br>in their words.</h2>
+            </div>
+            <div class="review-grid">
+                <figure class="review">
+                    <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    <p class="review-title">Spectacular!</p>
+                    <blockquote><p>“I didn’t expect those results at the very beginning!”</p></blockquote>
+                    <figcaption>anlglgr · App Store</figcaption>
+                </figure>
+                <figure class="review">
+                    <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    <p class="review-title">Congratulations</p>
+                    <blockquote><p>“An app that will make my life easier. Thank you.”</p></blockquote>
+                    <figcaption>Virtualinho · App Store · translated from Turkish</figcaption>
+                </figure>
+                <figure class="review">
+                    <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    <p class="review-title">Handy!</p>
+                    <blockquote><p>“It helps me keep up with my daily routine checks. Great.”</p></blockquote>
+                    <figcaption>kajdjskakfjd · App Store · translated from Turkish</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 8. Final -->
+        <section class="final">
             <div class="final-grid" id="final-grid" aria-hidden="true"></div>
-            <div class="final-copy reveal">
-                <img src="habitbit.png" alt="" width="78" height="78">
-                <h2 id="final-title">Start with one square.</h2>
-                <p>The rest is what you return for.</p>
-                <a class="app-store-button light" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener noreferrer" aria-label="Download HabitBit on the App Store">
-                    <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5c0 26.2 4.8 53.3 14.4 81.2 12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM262.1 104.5c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 52.3-11.4 69.5-34.3z"/></svg>
-                    <span><small>Download on the</small><strong>App Store</strong></span>
-                </a>
-            </div>
+            <h2 class="mega center"><span class="mask"><span>Start with</span></span><span class="mask"><span>one square.</span></span></h2>
+            <a class="pill" href="https://apps.apple.com/app/id6755720599" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download on the App Store</a>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-inner">
-            <a class="brand footer-brand" href="#top"><img src="habitbit.png" alt="" width="36" height="36"><span>HabitBit</span></a>
-            <div class="footer-links"><a href="privacy.html">Privacy</a><a href="tos.html">Terms</a><a href="mailto:alpsudilbilir@gmail.com">Support</a></div>
-            <p>© <span id="current-year">2026</span> HabitBit. Made by Alpsu Dilbilir.</p>
+    <footer class="footer">
+        <div class="footer-row">
+            <a href="mailto:alpsudilbilir@gmail.com" class="footer-mail">Support</a>
+            <div class="footer-links"><a href="privacy.html">Privacy</a><a href="tos.html">Terms</a><a href="#top">Back to top</a></div>
         </div>
+        <p class="giant" aria-hidden="true">HabitBit</p>
+        <p class="footer-copy">© 2026 HabitBit. Made by Alpsu Dilbilir. Motivation will not change your life. Habits will.</p>
     </footer>
-    <script src="app.js?v=6" defer></script>
+
+    <script src="site.js?v=9" defer></script>
 </body>
 </html>

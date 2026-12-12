@@ -519,3 +519,10 @@ footer { padding: 42px 24px; color: var(--white); background: #070808; border-to
     *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
     .reveal { opacity: 1; transform: none; }
 }
+
+/* Brand story (Our story) */
+.proof-story { grid-column: 2; max-width: 650px; display: grid; gap: 18px; }
+.proof-story p { margin: 0; color: var(--muted-dark); font-size: 20px; line-height: 1.55; }
+.proof-story .story-signoff { margin-top: 10px; color: var(--white); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+@media (max-width: 980px) { .proof-story { grid-column: 1; } }
+@media (max-width: 720px) { .proof-story p { font-size: 17px; } .proof-story .story-signoff { font-size: 24px; } }
